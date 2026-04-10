@@ -4,9 +4,9 @@
 
 ```
 ASTI-Website/
-├── ASTI-ForgotPW.html      ← Main website (open this)
-├── ASTI-ForgotPW.css       ← Styles (auto-linked by HTML)
-├── ASTI-ForgotPW.js        ← Main app logic (auto-linked by HTML)
+├── ASTI WEBSITE.html       ← Main website (open this)
+├── ASTI-WEBSITE.css        ← Styles (auto-linked by HTML)
+├── ASTI-WEBSITE.js         ← Main app logic (auto-linked by HTML)
 ├── backend-connector.js    ← Backend hook (auto-linked by HTML)
 ├── server.js               ← Node.js email backend
 ├── package.json            ← Dependencies
@@ -20,7 +20,7 @@ ASTI-Website/
 ## 🖥️ Option 1: Just Open in Browser (No Server)
 
 1. Extract the zip
-2. Double-click `ASTI-ForgotPW.html`
+2. Double-click `ASTI WEBSITE.html`
 3. Website works! (EmailJS handles emails — you set that up yourself)
 
 ---
@@ -46,13 +46,13 @@ npm install
 ```bash
 npm start
 ```
-Open http://localhost:3000/ASTI-ForgotPW.html
+Open http://localhost:3000/ASTI WEBSITE.html
 
 ---
 
 ## ✅ How It Works
 
-- `ASTI-ForgotPW.html` loads → `ASTI-ForgotPW.css` (styles) + `ASTI-ForgotPW.js` (app logic) + `backend-connector.js` (email hook)
+- `ASTI WEBSITE.html` loads → `ASTI-WEBSITE.css` (styles) + `ASTI-WEBSITE.js` (app logic) + `backend-connector.js` (email hook)
 - When a complaint is submitted → `backend-connector.js` sends data to `server.js` → email sent to `onemanshow710@gmail.com`
 - If no server running, the backend connector silently skips (no errors)
 - Your EmailJS setup works independently either way
